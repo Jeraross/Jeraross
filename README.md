@@ -10,7 +10,7 @@
 
 ---
 
-Hey there! I’m a **Software Engineer at Accenture**, living the developer life between internal fights with myself and defending Gotham sometimes...
+Hey there! I’m a **Software Engineer at Visagio**, living the developer life between internal fights with myself and defending Gotham sometimes...
 
 I'm a **Backend Developer**, but I like to dip my toes into all corners of the tech universe 
 
@@ -47,12 +47,3 @@ I'm a **Backend Developer**, but I like to dip my toes into all corners of the t
   <img src="https://img.shields.io/badge/-ABAP-F26614?style=flat&logo=sap&logoColor=white"/>
   <img src="https://img.shields.io/badge/-n8n-FF5500?style=flat&logo=n8n&logoColor=white"/>
 </details>
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Jeraross&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeraross&layout=compact&theme=dracula&langs_count=10"/>
-</div>

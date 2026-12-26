@@ -15,7 +15,7 @@ Hey there! I’m a **Software Engineer at Visagio**, living the developer life b
 I'm a **Backend Developer**, but I like to dip my toes into all corners of the tech universe 
 
 - Wrapping up my **Computer Science** degree at **CESAR School**  
-- Reach me at: **jerinha2006@gmail.com**
+- Reach me at: **jera.b.rossi@gmail.com**
 
 ---
 
@@ -32,18 +32,11 @@ I'm a **Backend Developer**, but I like to dip my toes into all corners of the t
 <details open>
   <summary><b>Backend (My Bread & Butter)</b></summary>
   <br/>
-  <img src="https://skillicons.dev/icons?i=python,django,java,spring,typescript,javascript,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=python,java,kotlin,spring,typescript,javascript,nodejs,c,cpp" />
 </details>
 
 <details>
   <summary><b>Frontend (Yeah, I do this too)</b></summary>
   <br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css" />
-</details>
-
-<details>
-  <summary><b>Enterprise & Niche Stuff</b></summary>
-  <br/>
-  <img src="https://img.shields.io/badge/-ABAP-F26614?style=flat&logo=sap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-n8n-FF5500?style=flat&logo=n8n&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=react,nestjs,nextjs,vuejs,tailwind" />
 </details>
